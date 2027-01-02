@@ -6,6 +6,12 @@ The project follows Semantic Versioning once its public API reaches a stable con
 
 ## [Unreleased]
 
+## [0.1.1](https://github.com/LATTIX-IO/fhewasm/compare/v0.1.0...v0.1.1) - 2027-01-02
+
+### Other
+
+- add explicit lifecycle state transitions ([#21](https://github.com/LATTIX-IO/fhewasm/pull/21))
+
 ### Added
 
 ### Changed
